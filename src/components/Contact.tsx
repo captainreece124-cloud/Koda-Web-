@@ -285,11 +285,11 @@ export default function Contact() {
                 Email
               </div>
               <a
-                href="mailto:hello@kodawebsolutions.com"
+                href="mailto:britspeter6@gmail.com"
                 className="text-sm hover:text-[var(--primary)] transition-colors duration-200"
                 style={{ color: 'var(--text)', fontFamily: 'var(--font-body)' }}
               >
-                hello@kodawebsolutions.com
+                britspeter6@gmail.com
               </a>
             </div>
             <div>
