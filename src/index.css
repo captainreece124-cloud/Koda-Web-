@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@import "./styles/globals.css";
+
+@theme {
+  --color-primary: #D4AF37;
+  --color-primary-dim: #A8882A;
+  --font-heading: "Cormorant Garamond", serif;
+  --font-body: "DM Sans", sans-serif;
+}
+
+@utility text-hero {
+  font-size: clamp(3rem, 9vw, 7.5rem);
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+@utility text-section-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+@utility text-display-number {
+  font-size: clamp(5rem, 12vw, 10rem);
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+@utility section-padding {
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
+
+@utility section-padding-lg {
+  padding-top: 8rem;
+  padding-bottom: 8rem;
+}
+
+@utility gold-gradient-text {
+  background: linear-gradient(
+    135deg,
+    var(--primary) 0%,
+    var(--primary-dim) 50%,
+    var(--primary) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
